@@ -53,6 +53,8 @@ return (
         <h3 className='text-3xl font-sans text-[#808034] font-semibold flex flex-col items-center'>
             Today's temperature will be blank degrees F. 
         </h3>
+
+        <p className='font-semibold py-10'> Step 2: Color Analysis </p>
     </div>
 
 
