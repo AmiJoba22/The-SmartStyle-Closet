@@ -52,8 +52,12 @@ return (
      className=' rounded-4xl py-3 px-55 border-2 border-[#723480] hover:border-[#723480] active:border-[#723480] transition-colors'
     />
 
-    {isZipEntered && (
-        <div>
+    
+        <div className={`mt-3 transition-all duration-300 ease-out ${
+          isZipEntered
+            ? 'opacity-100 translate-y-0'
+            : 'opacity-0 -translate-y-2 pointer-events-none'
+        }`}>
         <p className='success_location_response text-2xl font-dot flex flex-col items-center py-10'>
             You are currently in City, State
         </p>
@@ -69,7 +73,7 @@ return (
 </svg>
 </div>
 
-)}
+
 
     </div>
 
