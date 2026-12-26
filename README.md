@@ -16,7 +16,7 @@ Based on the Engineering Design Review I created in 2024, for my Software Engine
 
 Logo:
 
-<img width="500" height="500" alt="imageedit_1_2843362820" src="https://github.com/user-attachments/assets/bdeff734-3b54-4c8e-937b-cd7c60923568" />
+<img width="300" height="300" alt="imageedit_1_2843362820" src="https://github.com/user-attachments/assets/bdeff734-3b54-4c8e-937b-cd7c60923568" />
 
 
 Typography:
